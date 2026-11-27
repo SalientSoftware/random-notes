@@ -1,0 +1,24 @@
+Delete unused apple accounts
+-sgirishmr@gmail.com	
+-salientapple@gmail.com	
+-salientapps@gmail.com
+
+build and release ios
+-inacle 1.2.0
+
+migrate
+-https://github.com/vivekin/cams-kfintech
+-https://github.com/vivekin/inacle-app/
+
+
+----Inacle 1.2.0 build details --------------------------------------------------------------------
+Flutter version 3.47.7 on channel stable
+Framework revision abaf9c5237 (7 weeks ago), 2026-10-08 09:51:21 -0700
+Engine revision deb287481e
+Dart version 3.13.5
+DevTools version 2.60.0
+
+Android toolchain - develop for Android devices (Android SDK version 36.1.0) [8.0s]
+Emulator version 36.5.11.0 (build_id 15261927)
+Platform android-36.1, build-tools 36.1.0
+Java version OpenJDK Runtime Environment (build 21.0.10+-14961533-b1163.108)
