@@ -17,8 +17,8 @@ From:github.com/dashboard
     Visibility - Public/Private
     Click create
 
-
-winget install --id GitHub.cli
+## not needed
+## winget install --id GitHub.cli
 
 Install git on windows
 https://git-scm.com/install/windows
