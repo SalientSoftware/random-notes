@@ -1,0 +1,39 @@
+Modernize the UI of my existing PHP website so it looks clean and current.
+This is a visual change only.
+
+BEFORE EDITING
+Read the templates, includes, CSS and JavaScript to see how styles are applied
+and whether a framework (such as Bootstrap) is in use. Then give me a short plan
+listing the files you will change, and wait for my approval.
+
+DO NOT CHANGE
+- PHP logic, database queries, sessions, authentication or validation
+- URLs, routing, links or redirects
+- Form actions, methods, input names, values or hidden fields
+- IDs, classes or data attributes used by JavaScript, CSS selectors or tests
+- Text, content, page structure or features
+- Responsive behaviour: the site already works on all screen sizes and must keep the same breakpoints, stacking order and show/hide rules
+
+HOW TO MAKE THE CHANGE
+- Keep the diff as small as possible. Prefer CSS over markup changes.
+- Try to keep my existing colour palette
+- Put the new styles in one stylesheet, loaded after the existing CSS.
+- Define colours, fonts, spacing, corner radius and shadows as CSS variables
+  at the top of that file.
+- Reuse existing class names. If markup must change (for example, to remove an
+  inline style), change only that and tell me why.
+- Avoid !important unless there is no clean alternative.
+- Do not add frameworks, libraries or build steps.
+
+DESIGN DIRECTION
+- Clean and minimal, with generous but consistent spacing
+- Neutral background and one accent colour taken from my current branding
+- A system font stack and a clear type hierarchy
+- Consistent buttons, inputs, tables, cards, navigation and alerts
+- Subtle borders, soft shadows and slightly rounded corners
+- Visible hover and keyboard focus states, and readable contrast (WCAG AA)
+
+VERIFY AND REPORT
+- Check each page at mobile, tablet and desktop widths.
+- Confirm that forms, menus, modals and other scripts still work.
+- List every file changed, and anything you could not check.
